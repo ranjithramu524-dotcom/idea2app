@@ -1,0 +1,22 @@
+# Python / Backend
+__pycache__/
+*.py[cod]
+*.db
+*.sqlite3
+.pytest_cache/
+.venv/
+venv/
+.env
+**/.env
+.env.*
+!.env.example
+.dev_jwt_secret
+backend/.dev_jwt_secret
+
+# Node / Frontend
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.env.local
+*.tsbuildinfo
+npm-debug.log*
